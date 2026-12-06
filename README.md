@@ -20,67 +20,37 @@ I write desktop software that lives close to the machine: screen capture on the 
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### <img src="assets/heavendesk-icon.svg" width="26" align="top"> Heavendesk
+<a href="https://heavendesk.com"><img src="assets/heavendesk-card.png" alt="Heavendesk"></a>
 
-Low-latency remote desktop for **Windows and Linux**, built from scratch in C++.
-The screen is captured and encoded on the graphics card, so it feels like sitting at the machine, not watching a video of it.
+<img src="assets/heavendesk-icon.svg" width="16" align="top"> **[Heavendesk](https://heavendesk.com)**<br>
+<sub>Low-latency remote desktop for Windows and Linux, built from scratch in C++. The screen is captured and encoded on the GPU. Closed source.</sub>
 
-- Wayland, X11 and Windows hosts, every monitor as its own stream
-- Reach a machine at the login screen, no open session needed
-- Works on strict networks: only outgoing HTTPS on port 443
-- File transfer and a remote terminal since 0.2
-
-[![Website](https://img.shields.io/badge/heavendesk.com-e8c987?style=flat-square)](https://heavendesk.com)
-[![Org](https://img.shields.io/badge/GitHub-Heavendesk-181717?style=flat-square&logo=github)](https://github.com/Heavendesk)
-[![Status](https://img.shields.io/badge/status-free_beta-5b6cff?style=flat-square)](https://heavendesk.com/downloads)
-
-<sub>Closed source. Free during the beta.</sub>
+[![Status](https://img.shields.io/badge/free_beta-5b6cff?style=flat-square)](https://heavendesk.com/downloads)
+[![Org](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/Heavendesk)
 
 </td>
-<td width="50%" valign="top">
-<a href="https://heavendesk.com"><img src="assets/heavendesk.png" alt="Heavendesk app"></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/TryCoffee/kiln"><img src="assets/kiln.png" alt="Kiln"></a>
-</td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### <img src="assets/kiln-icon.svg" width="26" align="top"> Kiln
+<a href="https://github.com/TryCoffee/kiln"><img src="assets/kiln-card.png" alt="Kiln"></a>
 
-USB flasher for **Linux, Windows and macOS**. Every write is read back and compared, and it only ever offers USB drives, SD cards and removable disks.
-
-- Raw image writes (Linux ISOs, `.img`) with verification
-- Windows 11 install sticks, with optional Rufus-style tweaks: skip TPM and Secure Boot checks, no Microsoft account
-- Ventoy disks in one click
+<img src="assets/kiln-icon.svg" width="16" align="top"> **[Kiln](https://github.com/TryCoffee/kiln)**<br>
+<sub>USB flasher for Linux, Windows and macOS that reads back every write. Linux ISOs, Windows 11 sticks with Rufus-style tweaks, Ventoy.</sub>
 
 [![Release](https://img.shields.io/github/v/release/TryCoffee/kiln?style=flat-square&color=e2401f)](https://github.com/TryCoffee/kiln/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/TryCoffee/kiln/total?style=flat-square)](https://github.com/TryCoffee/kiln/releases)
-[![Website](https://img.shields.io/badge/kiln--usb.pages.dev-e2401f?style=flat-square)](https://kiln-usb.pages.dev)
-[![License](https://img.shields.io/badge/license-GPL--3.0-blue?style=flat-square)](https://github.com/TryCoffee/kiln/blob/main/LICENSE)
+[![Website](https://img.shields.io/badge/website-e2401f?style=flat-square)](https://kiln-usb.pages.dev)
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### DRAW
+<a href="https://github.com/TryCoffee/DaVinci-Resolve-AAC-workaround"><img src="assets/draw-card.png" alt="DRAW"></a>
 
-**D**aVinci **R**esolve **A**AC **W**orkaround. Resolve on Linux can't import AAC audio, so DRAW batch-converts the audio of `.mp4` and `.mkv` files to lossless FLAC and copies the video untouched.
+**[DRAW](https://github.com/TryCoffee/DaVinci-Resolve-AAC-workaround)**<br>
+<sub><b>D</b>aVinci <b>R</b>esolve <b>A</b>AC <b>W</b>orkaround: converts the AAC audio of .mp4 and .mkv files to FLAC so Resolve on Linux can import them. Video stays untouched.</sub>
 
-- Skips files that are already FLAC (checked with `ffprobe`)
-- Real per-file progress, and Stop really stops
-- PyQt6, follows your system theme
-
-[![Repo](https://img.shields.io/badge/GitHub-DRAW-181717?style=flat-square&logo=github)](https://github.com/TryCoffee/DaVinci-Resolve-AAC-workaround)
 [![License](https://img.shields.io/badge/license-AGPL--3.0-blue?style=flat-square)](https://github.com/TryCoffee/DaVinci-Resolve-AAC-workaround/blob/main/LICENSE)
 
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/TryCoffee/DaVinci-Resolve-AAC-workaround"><img src="assets/draw.png" alt="DRAW"></a>
 </td>
 </tr>
 </table>
